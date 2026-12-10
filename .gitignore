@@ -1,0 +1,12 @@
+# Python environments
+.venv/
+venv/
+
+# Python cache and notebook runtime files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Downloaded evaluation data and large checkpoint
+imagine_test_patches/
+w2rformer_best_model.pth
