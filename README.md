@@ -64,6 +64,11 @@ The repository includes image split metadata for both datasets:
 
 These JSON files record the training and test image splits; the original full Imagine and Forchheim image datasets are not included here.
 
+## Public dataset links
+
+- Forchheim dataset: [Forchheim Open Database](https://faui1-files.cs.fau.de/public/mmsec/datasets/fodb/)
+- Imagine dataset: [Imagine](https://kisi.pcz.pl/imagine/)
+
 ## Download the model and Imagine test patches
 
 Download the trained checkpoint and Imagine test-patch ZIP archive from the shared [Google Drive folder](https://drive.google.com/drive/folders/13FDkGwZxglWKaIuj4gMI6Pu7u9u7AaJC).
@@ -97,8 +102,6 @@ w2rformer_best_model.pth
 imagine_test_patches/
 ```
 
-The compiled extension hides the Python model source from the notebook but is not encryption and cannot guarantee protection from reverse engineering. The extension must be built for Linux and compatible with the Python/PyTorch versions used to run the notebook.
-
 ## Run the evaluation
 
 1. Open `w2rformer_notebook.ipynb` in VS Code or Jupyter.
@@ -124,12 +127,6 @@ The notebook prints the measured patch-level and image-level results for the sup
 ## Scope
 
 The paper also evaluates the Forchheim dataset and robustness under image distortions. Those experiments are not included in the current evaluation notebook.
-
-## Citation
-
-If you use this work, please cite:
-
-> Rahul Rawat and Vishwas Rathi. “W2RFormer: Wavelet-Guided Dual-Branch Transformer with Cross-Attention Fusion for Source Camera Identification.”
 
 ## License
 
