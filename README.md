@@ -62,7 +62,7 @@ The repository includes image split metadata for both datasets:
 - `forchheim_split/train_images.json`
 - `forchheim_split/test_images.json`
 
-These JSON files record the training and test image splits; the original full Imagine and Forchheim image datasets are not included here.
+For both datasets, 70% of images are used for training and 30% for testing. The original full Imagine and Forchheim image datasets are not included here.
 
 ## Public dataset links
 
